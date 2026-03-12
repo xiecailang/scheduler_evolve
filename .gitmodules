@@ -1,0 +1,6 @@
+[submodule "deps/openevolve"]
+	path = deps/openevolve
+	url = https://github.com/algorithmicsuperintelligence/openevolve.git
+[submodule "deps/vllm"]
+	path = deps/vllm
+	url = https://github.com/vllm-project/vllm.git
